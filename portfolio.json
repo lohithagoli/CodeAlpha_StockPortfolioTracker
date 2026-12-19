@@ -1,0 +1,30 @@
+[
+    {
+        "symbol": "TCS",
+        "name": "Tata Consultancy Services",
+        "buy_price": 3500.0,
+        "current_price": 3800.0,
+        "quantity": 10
+    },
+    {
+        "symbol": "INFY",
+        "name": "Infosys",
+        "buy_price": 1500.0,
+        "current_price": 1650.0,
+        "quantity": 5
+    },
+    {
+        "symbol": "WIPRO",
+        "name": "wipro",
+        "buy_price": 500.0,
+        "current_price": 550.0,
+        "quantity": 8
+    },
+    {
+        "symbol": "RELIANCE",
+        "name": "Reliance industries",
+        "buy_price": 1200.0,
+        "current_price": 1500.0,
+        "quantity": 4
+    }
+]
